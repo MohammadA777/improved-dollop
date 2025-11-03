@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ліхтар Luxury 2820 TP — Потужне світло всюди!</title>
+  <style>
+    body {font-family: Arial, sans-serif; margin:0; padding:0; background:#f9f9f9; color:#222;}
+    header {background:#000; color:#fff; text-align:center; padding:2rem 1rem;}
+    header h1 {font-size:2rem;}
+    .btn {display:inline-block; background:#ffb400; color:#000; padding:1rem 2rem; text-decoration:none; font-weight:bold; border-radius:10px;}
+    .section {padding:2rem 1rem; max-width:900px; margin:auto;}
+    .features ul {list-style:none; padding:0;}
+    .features li {background:#fff; margin:0.5rem 0; padding:1rem; border-radius:8px; box-shadow:0 2px 4px rgba(0,0,0,0.1);}
+    .order form {display:flex; flex-direction:column; gap:10px;}
+    .order input, .order button {padding:1rem; font-size:1rem; border-radius:8px; border:1px solid #ccc;}
+    .order button {background:#ffb400; border:none; cursor:pointer; font-weight:bold;}
+    .order button:hover {background:#ffcc33;}
+    img {max-width:100%; border-radius:10px;}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Ліхтар <strong>Luxury 2820 TP</strong></h1>
+  <p>Потужний. Надійний. Зручний у будь-якій ситуації.</p>
+  <img src="product.jpg" alt="Ліхтар Luxury 2820 TP">
+  <p><a href="#order" class="btn">Купити зі знижкою</a></p>
+</header>
+
+<section class="section features">
+  <h2>Переваги Luxury 2820 TP</h2>
+  <ul>
+    <li>💡 Яскравість до 1200 люмен</li>
+    <li>🔋 Вбудований акумулятор — до 10 годин роботи</li>
+    <li>💦 Водонепроникний корпус (IPX6)</li>
+    <li>⚙️ 3 режими освітлення</li>
+    <li>🔌 Зарядка через USB</li>
+  </ul>
+</section>
+
+<section class="section usage">
+  <h2>Ідеально підходить для</h2>
+  <p>🏕️ Туризму • 🚗 Автомобіля • 🏠 Дому • 🚴‍♂️ Вечірніх прогулянок</p>
+  <img src="usage.jpg" alt="Використання ліхтаря Luxury 2820 TP">
+</section>
+
+<section class="section reviews">
+  <h2>Відгуки покупців</h2>
+  <blockquote>“Отримав за 2 дні, світить дуже яскраво! Рекомендую!” — Андрій, Київ</blockquote>
+  <blockquote>“Беру з собою на риболовлю. Акумулятор тримає довго.” — Олег, Львів</blockquote>
+</section>
+
+<section id="order" class="section order">
+  <h2>Замовити зараз</h2>
+  <p><strong>Ціна: <s>999 грн</s> → 699 грн</strong></p>
+  <form>
+    <input type="text" placeholder="Ваше ім'я" required>
+    <input type="tel" placeholder="Ваш телефон" required>
+    <button type="submit">Оформити замовлення</button>
+  </form>
+</section>
+
+<footer style="text-align:center; padding:1rem; background:#222; color:#fff;">
+  <p>© 2025 Ліхтар Luxury 2820 TP | Доставка по всій Україні</p>
+</footer>
+
+</body>
+</html>
